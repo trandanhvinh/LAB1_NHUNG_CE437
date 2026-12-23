@@ -1,0 +1,26 @@
+# STM32CubeIDE build outputs
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.srec
+*.launch
+
+# Eclipse / CubeIDE workspace & temp files
+.metadata/
+*.tmp
+*.bak
+*.log
+!docs/uart.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
